@@ -5,8 +5,8 @@ import qs.Ui as Ui
 Ui.BarWidget {
   id: root
   moduleName: "pukekohetech.relay"
-  implicitWidth: button.implicitWidth
-  implicitHeight: button.implicitHeight
+  implicitWidth: root.vertical ? root.barSize : button.implicitWidth
+  implicitHeight: root.vertical ? Math.max(root.barSize, button.implicitHeight) : button.implicitHeight
   Translations { id: strings; directory: Qt.resolvedUrl("i18n") }
   Ui.WidgetButton {
     id: button
