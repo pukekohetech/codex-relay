@@ -6,7 +6,7 @@ Pick a project folder, describe the goal and assign a coding assistant to each r
 
 ## Install
 
-This bundle targets x86-64 Omarchy Linux with the Omarchy 4 plugin system, Qt 6 Quick Controls, Python 3, GTK 4, PyGObject and Foot. The included app was built on Omarchy 4.0.0.alpha. It uses the Omarchy launcher and expects ~/.local/bin on your desktop PATH.
+This bundle targets x86-64 Omarchy Linux with the Omarchy 4 plugin system, Qt 6 Quick Controls, Python 3, GTK 4, PyGObject and Foot. It uses the Omarchy launcher and expects ~/.local/bin on your desktop PATH.
 
 1. Extract the entire ZIP. Open a terminal inside the extracted Codex-Relay-Omarchy folder.
 2. Inspect install.sh and run `bash install.sh` as your normal user. The installer checks file hashes, installs the app under ~/.local, copies the widget into the Omarchy plugin directory and adds it to the right of the bar. It leaves your keyboard shortcuts unchanged.

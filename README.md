@@ -10,6 +10,8 @@ Run a team of coding assistants from the Omarchy desktop. Pick a project folder,
 
 The Marketplace widget launches the `codex-relay` executable on your PATH. The release ZIP includes both the desktop app and the widget.
 
+If you installed the widget through the Marketplace, extract the ZIP and run `install -Dm755 app/codex-relay ~/.local/bin/codex-relay` from the extracted folder instead of running the full installer. See the [runtime dependencies](distribution/README.md#install). Remove the Marketplace widget with `omarchy plugin remove pukekohetech.relay`. This leaves the desktop application installed.
+
 1. Install and sign in to a supported CLI. Codex is the default. Relay also has adapters for Antigravity, Claude Code, Grok and Pi. Provider support depends on the CLI version and your account.
 2. Extract the release ZIP, open its folder in a terminal and inspect the installer. Run `bash install.sh` as your normal user. Use the release asset named **Codex-Relay-Omarchy.zip** for this step.
 3. Click ⇄ on the bar or open Codex Relay from the app menu. Try a disposable project folder and set **Max agents** to 1 to inspect the plan before continuing.
