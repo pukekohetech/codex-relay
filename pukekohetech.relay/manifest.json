@@ -1,0 +1,7 @@
+{
+  "schemaVersion":1, "id":"pukekohetech.relay", "name":"Codex Relay",
+  "version":"1.0.0", "author":"pukekohetech",
+  "description":"Open the agent team launcher",
+  "kinds":["bar-widget"], "entryPoints":{"barWidget":"BarWidget.qml"},
+  "barWidget":{"displayName":"Codex Relay","description":"Launch Codex Relay","category":"Tools","allowMultiple":false,"defaultSection":"right"}
+}

@@ -1,0 +1,13 @@
+{
+  "Max agents": "Max agents",
+  "One agent per ticket, in sequence. The first agent plans the work.": "One agent per ticket, in sequence. The first agent plans the work.",
+  "Project folder": "Project folder",
+  "Browse\u2026": "Browse\u2026",
+  "Prompt": "Prompt",
+  "What should the agents do?": "What should the agents do?",
+  "Agents can edit this folder. Repeat the same prompt to resume.": "Agents can edit this folder. Repeat the same prompt to resume.",
+  "Stop": "Stop",
+  "Running\u2026": "Running\u2026",
+  "Go": "Go",
+  "Agent activity will appear here.": "Agent activity will appear here."
+}

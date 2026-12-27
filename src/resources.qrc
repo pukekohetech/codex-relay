@@ -1,0 +1,16 @@
+<RCC>
+    <qresource prefix="/">
+        <file>relay/roles/researcher.md</file>
+        <file>relay/roles/verifier.md</file>
+        <file>relay/roles/reviewer.md</file>
+        <file>relay/roles/builder.md</file>
+        <file>relay/roles/planner.md</file>
+        <file>relay/AGENTS.md</file>
+        <file>pick.py</file>
+        <file>runner.py</file>
+        <file>handover.py</file>
+        <file alias="Main.qml">Main.qml</file>
+        <file alias="codex-relay.svg">../share/codex-relay.svg</file>
+        <file alias="i18n/en.json">i18n/en.json</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Codex Relay
+Comment=Run Codex tickets in a project folder
+Exec=codex-relay
+Icon=codex-relay
+Terminal=false
+Categories=Utility;
+StartupWMClass=codex-relay
