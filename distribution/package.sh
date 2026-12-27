@@ -7,10 +7,12 @@ out=$stage/$name
 mkdir -p "$out"/{app,source}
 cp -r CMakeLists.txt LICENSE src tests bin share "$out/source/"
 find "$out/source" -type f -name "*.pyc" -delete
-cp -r pukekohetech.relay LICENSE "$out/"
+mkdir "$out/pukekohetech.relay"
+cp -r manifest.json BarWidget.qml i18n "$out/pukekohetech.relay/"
+cp LICENSE "$out/"
 cp distribution/{README.md,install.sh} "$out/"
 cp build/codex-relay "$out/app/"
-echo '{"hint":"Open Codex Relay"}' > "$out/pukekohetech.relay/i18n/en.json"
+sed -i "s|(../preview.png)|(preview.png)|" "$out/README.md"
 export HOME="$stage/demo"
 export XDG_CONFIG_HOME="$HOME/.config" XDG_STATE_HOME="$HOME/.local/state" XDG_CACHE_HOME="$HOME/.cache"
 mkdir -p "$HOME"

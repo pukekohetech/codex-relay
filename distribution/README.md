@@ -1,6 +1,6 @@
 # Codex Relay for Omarchy
 
-![Example project with two completed tickets and two waiting](preview.png)
+![Example project with two completed tickets and two waiting](../preview.png)
 
 Pick a project folder, describe the goal and assign a coding assistant to each role. Relay tracks the planner, researcher, builder, reviewer and verifier in a live ticket list. Agents take turns within a folder. New run opens a second window for a separate project.
 

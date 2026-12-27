@@ -1,12 +1,14 @@
 # Codex Relay for Omarchy
 
-![A sample book catalogue project with two of four tickets complete](distribution/preview.png)
+![A sample book catalogue project with two of four tickets complete](preview.png)
 
 Run a team of coding assistants from the Omarchy desktop. Pick a project folder, enter a goal and assign a provider, model and reasoning level to each role. The live board shows which ticket is active and when you need to step in.
 
 **[Download the Linux x86-64 installer ZIP](https://github.com/pukekohetech/codex-relay/releases/latest/download/Codex-Relay-Omarchy.zip)** · [Setup and removal](distribution/README.md) · [Releases](https://github.com/pukekohetech/codex-relay/releases)
 
 ## Get started
+
+The Marketplace widget launches the `codex-relay` executable on your PATH. The release ZIP includes both the desktop app and the widget.
 
 1. Install and sign in to a supported CLI. Codex is the default. Relay also has adapters for Antigravity, Claude Code, Grok and Pi. Provider support depends on the CLI version and your account.
 2. Extract the release ZIP, open its folder in a terminal and inspect the installer. Run `bash install.sh` as your normal user. Use the release asset named **Codex-Relay-Omarchy.zip** for this step.
