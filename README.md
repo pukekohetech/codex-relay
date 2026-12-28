@@ -24,9 +24,19 @@ If you installed the widget through the Marketplace, extract the ZIP and run `in
 
 Agents can read and modify files and send context to their providers. Start with a backup and keep secrets out of the project. Review commands and provider costs. The project’s hidden `.codex-relay/` directory contains prompts, ticket history and agent reports. Exclude it from public commits unless you have reviewed its contents.
 
+## Where to make changes
+
+| Area | Starting point |
+| --- | --- |
+| Omarchy widget | [BarWidget.qml](BarWidget.qml) and [manifest.json](manifest.json) |
+| Desktop interface | [src/Main.qml](src/Main.qml) |
+| Application backend | [src/backend.cpp](src/backend.cpp) |
+| Terminal handover | [src/handover.py](src/handover.py) and [handover tests](tests/test_handover.py) |
+| Team instructions | [Relay instructions](src/relay/AGENTS.md) and [role descriptions](src/relay/roles) |
+
 ## Build and test
 
-The desktop app uses C++17, Qt 6 Quick Controls and Python 3 on Linux. See the [dependency list](distribution/README.md). To build from a checkout and run the offscreen test suite:
+The build requires CMake 3.21 or newer. The desktop app uses C++17, Qt 6 Quick Controls and Python 3 on Linux. See the [dependency list](distribution/README.md). To build from a checkout and run the offscreen test suite:
 
 ```bash
 bin/test
